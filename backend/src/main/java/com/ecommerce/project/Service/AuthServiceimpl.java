@@ -80,6 +80,22 @@ public class AuthServiceimpl implements AuthService {
     public UserProfileResponse me() {
         FirebaseUserPrincipal principal = authUtils.currentPrincipal();
         User user = principal.user();
+        if (user == null && isAdminEmail(principal.email())) {
+            // Admin account created directly in the Firebase console: create its profile on first login.
+            user = new User();
+            user.setEmail(principal.email());
+            user.setName(principal.name() != null ? principal.name() : "Store Admin");
+            user.setRole(AppRole.ADMIN.name());
+            user.setDealerStatus("NONE");
+            user.setReferralCode(IdGenerator.random(6));
+            user.setFcmTokens(new ArrayList<>());
+            user.setCreatedAt(Timestamp.now());
+            user.setUpdatedAt(Timestamp.now());
+            userRepository.save(principal.uid(), user);
+            user.setUid(principal.uid());
+            syncRoleClaim(principal.uid(), AppRole.ADMIN.name());
+            return toProfile(user);
+        }
         if (user == null) {
             UserProfileResponse response = new UserProfileResponse();
             response.setUid(principal.uid());
