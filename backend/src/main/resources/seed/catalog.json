@@ -1,0 +1,1874 @@
+{
+  "categories": [
+    {
+      "id": "ro-purifiers",
+      "name": "RO Purifiers",
+      "description": "Reverse osmosis purifiers for hard & borewell water",
+      "sortOrder": 1
+    },
+    {
+      "id": "uv-uf-purifiers",
+      "name": "UV & UF Purifiers",
+      "description": "Chemical-free purifiers for municipal water",
+      "sortOrder": 2
+    },
+    {
+      "id": "water-dispensers",
+      "name": "Dispensers",
+      "description": "Hot, cold & normal water dispensers",
+      "sortOrder": 3
+    },
+    {
+      "id": "pumps",
+      "name": "Pumps",
+      "description": "Booster, RO and pressure pumps",
+      "sortOrder": 4
+    },
+    {
+      "id": "filters",
+      "name": "Filters",
+      "description": "Membranes, cartridges & filter kits",
+      "sortOrder": 5
+    },
+    {
+      "id": "spares",
+      "name": "Spares",
+      "description": "Valves, adapters, taps & fittings",
+      "sortOrder": 6
+    }
+  ],
+  "products": [
+    {
+      "productId": "WP001",
+      "name": "AquaNova Pro RO+UV+UF 8L",
+      "category": "ro-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "7-stage RO+UV+UF purifier with mineral guard",
+      "description": "AquaNova Pro RO+UV+UF 8L - 7-stage ro+uv+uf purifier with mineral guard. 7-stage purification. Mineral guard retains calcium & magnesium. UV in tank keeps stored water pure. Smart LED filter-life indicator. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "7-stage purification",
+        "Mineral guard retains calcium & magnesium",
+        "UV in tank keeps stored water pure",
+        "Smart LED filter-life indicator"
+      ],
+      "specs": {
+        "Technology": "RO + UV + UF + TDS control",
+        "Capacity": "8 L",
+        "Purification rate": "15 L/hr",
+        "Max input TDS": "2000 ppm",
+        "Installation": "Wall / counter"
+      },
+      "mrp": 19199,
+      "retailPrice": 14999,
+      "dealerPrice": 11699,
+      "dealerMinQty": 5,
+      "stock": 25,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a sleek black wall-mounted RO water purifier with transparent 8 litre tank window and chrome tap, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4,
+      "reviewCount": 40,
+      "warrantyMonths": 12,
+      "tags": [
+        "bestseller",
+        "ro",
+        "uv"
+      ]
+    },
+    {
+      "productId": "WP002",
+      "name": "AquaNova Crystal RO 7L",
+      "category": "ro-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "Compact RO purifier for small families",
+      "description": "AquaNova Crystal RO 7L - compact ro purifier for small families. Transparent tank. Saves up to 50% water. Food-grade ABS body. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Transparent tank",
+        "Saves up to 50% water",
+        "Food-grade ABS body"
+      ],
+      "specs": {
+        "Technology": "RO + TDS control",
+        "Capacity": "7 L",
+        "Purification rate": "12 L/hr",
+        "Max input TDS": "1500 ppm",
+        "Installation": "Wall mounted"
+      },
+      "mrp": 12799,
+      "retailPrice": 9999,
+      "dealerPrice": 7799,
+      "dealerMinQty": 5,
+      "stock": 40,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a compact white and blue RO water purifier with 7 litre transparent tank, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.1,
+      "reviewCount": 93,
+      "warrantyMonths": 12,
+      "tags": [
+        "ro",
+        "budget"
+      ]
+    },
+    {
+      "productId": "WP003",
+      "name": "AquaNova Alkaline RO 9L",
+      "category": "ro-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "RO+UV with alkaline & copper boost",
+      "description": "AquaNova Alkaline RO 9L - ro+uv with alkaline & copper boost. Alkaline pH 8+ water. Copper infusion. Digital TDS display. Auto flush. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Alkaline pH 8+ water",
+        "Copper infusion",
+        "Digital TDS display",
+        "Auto flush"
+      ],
+      "specs": {
+        "Technology": "RO + UV + Alkaline + Copper",
+        "Capacity": "9 L",
+        "Purification rate": "18 L/hr",
+        "pH boost": "Up to 8.5",
+        "Installation": "Wall / counter"
+      },
+      "mrp": 23699,
+      "retailPrice": 18499,
+      "dealerPrice": 14399,
+      "dealerMinQty": 4,
+      "stock": 18,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a premium silver and black RO water purifier with copper accent panel and digital display, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.2,
+      "reviewCount": 146,
+      "warrantyMonths": 12,
+      "tags": [
+        "premium",
+        "alkaline"
+      ]
+    },
+    {
+      "productId": "WP004",
+      "name": "AquaNova Smart IoT RO 10L",
+      "category": "ro-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "Wi-Fi purifier with app alerts",
+      "description": "AquaNova Smart IoT RO 10L - wi-fi purifier with app alerts. Filter life on your phone. Real-time TDS monitoring. Voice assistant support. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Filter life on your phone",
+        "Real-time TDS monitoring",
+        "Voice assistant support"
+      ],
+      "specs": {
+        "Technology": "RO + UV-LED + UF",
+        "Capacity": "10 L",
+        "Connectivity": "Wi-Fi + app",
+        "Purification rate": "20 L/hr"
+      },
+      "mrp": 29399,
+      "retailPrice": 22999,
+      "dealerPrice": 17899,
+      "dealerMinQty": 3,
+      "stock": 12,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a modern matte grey smart RO water purifier with touch display panel and blue LED ring, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.3,
+      "reviewCount": 199,
+      "warrantyMonths": 12,
+      "tags": [
+        "smart",
+        "premium"
+      ]
+    },
+    {
+      "productId": "WP005",
+      "name": "PureFlow Classic RO 8L",
+      "category": "ro-purifiers",
+      "brand": "PureFlow",
+      "shortDescription": "Reliable everyday RO purifier",
+      "description": "PureFlow Classic RO 8L - reliable everyday ro purifier. Pre-sediment filter. Auto shut-off. Low maintenance. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Pre-sediment filter",
+        "Auto shut-off",
+        "Low maintenance"
+      ],
+      "specs": {
+        "Technology": "RO",
+        "Capacity": "8 L",
+        "Purification rate": "12 L/hr",
+        "Max input TDS": "1200 ppm"
+      },
+      "mrp": 10899,
+      "retailPrice": 8499,
+      "dealerPrice": 6599,
+      "dealerMinQty": 6,
+      "stock": 60,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white classic RO water purifier with blue front panel and 8 litre tank, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.4,
+      "reviewCount": 252,
+      "warrantyMonths": 12,
+      "tags": [
+        "budget",
+        "ro"
+      ]
+    },
+    {
+      "productId": "WP006",
+      "name": "PureFlow Under-Sink RO",
+      "category": "ro-purifiers",
+      "brand": "PureFlow",
+      "shortDescription": "Hidden under-sink RO with designer faucet",
+      "description": "PureFlow Under-Sink RO - hidden under-sink ro with designer faucet. Frees counter space. Designer gooseneck faucet. High flow. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Frees counter space",
+        "Designer gooseneck faucet",
+        "High flow"
+      ],
+      "specs": {
+        "Technology": "RO + UV",
+        "Capacity": "11 L tank",
+        "Faucet": "Stainless steel",
+        "Purification rate": "25 L/hr"
+      },
+      "mrp": 21799,
+      "retailPrice": 16999,
+      "dealerPrice": 13299,
+      "dealerMinQty": 3,
+      "stock": 15,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of an under-sink RO water purification system with three filter canisters, pressure tank and a chrome kitchen faucet, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.5,
+      "reviewCount": 305,
+      "warrantyMonths": 12,
+      "tags": [
+        "under-sink"
+      ]
+    },
+    {
+      "productId": "WP007",
+      "name": "HydroMax Commercial RO 25 LPH",
+      "category": "ro-purifiers",
+      "brand": "HydroMax",
+      "shortDescription": "High-capacity RO for offices & shops",
+      "description": "HydroMax Commercial RO 25 LPH - high-capacity ro for offices & shops. Ideal for 20-40 people. SS 304 body. Twin taps. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Ideal for 20-40 people",
+        "SS 304 body",
+        "Twin taps"
+      ],
+      "specs": {
+        "Technology": "RO + UV",
+        "Capacity": "25 L",
+        "Purification rate": "25 L/hr",
+        "Body": "Stainless steel"
+      },
+      "mrp": 37099,
+      "retailPrice": 28999,
+      "dealerPrice": 22599,
+      "dealerMinQty": 2,
+      "stock": 8,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a commercial stainless steel RO water purifier with large 25 litre storage tank, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.6,
+      "reviewCount": 358,
+      "warrantyMonths": 12,
+      "tags": [
+        "commercial"
+      ]
+    },
+    {
+      "productId": "WP008",
+      "name": "HydroMax Industrial RO 100 LPH",
+      "category": "ro-purifiers",
+      "brand": "HydroMax",
+      "shortDescription": "Industrial RO plant for schools & factories",
+      "description": "HydroMax Industrial RO 100 LPH - industrial ro plant for schools & factories. Skid-mounted. Pressure gauges. Auto flushing. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Skid-mounted",
+        "Pressure gauges",
+        "Auto flushing"
+      ],
+      "specs": {
+        "Technology": "RO",
+        "Output": "100 L/hr",
+        "Frame": "Powder-coated MS",
+        "Membranes": "2 x 4040"
+      },
+      "mrp": 83199,
+      "retailPrice": 64999,
+      "dealerPrice": 50699,
+      "dealerMinQty": 1,
+      "stock": 4,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of an industrial RO water treatment plant on a steel frame with blue membrane housings and pressure gauges, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.7,
+      "reviewCount": 411,
+      "warrantyMonths": 12,
+      "tags": [
+        "commercial",
+        "industrial"
+      ]
+    },
+    {
+      "productId": "WP009",
+      "name": "AquaNova Copper RO 8L",
+      "category": "ro-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "RO with copper vessel goodness",
+      "description": "AquaNova Copper RO 8L - ro with copper vessel goodness. Copper-infused water. UV disinfection. Water level indicator. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Copper-infused water",
+        "UV disinfection",
+        "Water level indicator"
+      ],
+      "specs": {
+        "Technology": "RO + UV + Copper",
+        "Capacity": "8 L",
+        "Purification rate": "15 L/hr"
+      },
+      "mrp": 17299,
+      "retailPrice": 13499,
+      "dealerPrice": 10499,
+      "dealerMinQty": 5,
+      "stock": 22,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white and copper coloured RO water purifier with glossy front and 8 litre tank, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.8,
+      "reviewCount": 464,
+      "warrantyMonths": 12,
+      "tags": [
+        "copper"
+      ]
+    },
+    {
+      "productId": "WP010",
+      "name": "AquaNova Hot & Ambient RO",
+      "category": "ro-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "RO purifier that also dispenses hot water",
+      "description": "AquaNova Hot & Ambient RO - ro purifier that also dispenses hot water. Instant hot water for tea. Child lock. Energy saving. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Instant hot water for tea",
+        "Child lock",
+        "Energy saving"
+      ],
+      "specs": {
+        "Technology": "RO + UV",
+        "Capacity": "6 L",
+        "Hot water": "45/60/80°C"
+      },
+      "mrp": 31999,
+      "retailPrice": 24999,
+      "dealerPrice": 19499,
+      "dealerMinQty": 3,
+      "stock": 10,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a tall white RO water purifier with two taps for hot and normal water and a touch panel, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4,
+      "reviewCount": 517,
+      "warrantyMonths": 12,
+      "tags": [
+        "premium",
+        "hot"
+      ]
+    },
+    {
+      "productId": "WP011",
+      "name": "PureFlow Zero-Waste RO",
+      "category": "ro-purifiers",
+      "brand": "PureFlow",
+      "shortDescription": "Recovers up to 70% water",
+      "description": "PureFlow Zero-Waste RO - recovers up to 70% water. Eco recovery mode. Less reject water. Silent pump. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Eco recovery mode",
+        "Less reject water",
+        "Silent pump"
+      ],
+      "specs": {
+        "Technology": "RO + UV + UF",
+        "Recovery": "Up to 70%",
+        "Capacity": "8 L"
+      },
+      "mrp": 22999,
+      "retailPrice": 17999,
+      "dealerPrice": 13999,
+      "dealerMinQty": 3,
+      "stock": 14,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a modern white RO water purifier with green leaf accent and slim design, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.1,
+      "reviewCount": 570,
+      "warrantyMonths": 12,
+      "tags": [
+        "eco"
+      ]
+    },
+    {
+      "productId": "WP012",
+      "name": "AquaNova Mini RO 5L",
+      "category": "ro-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "Space-saving RO for bachelors & couples",
+      "description": "AquaNova Mini RO 5L - space-saving ro for bachelors & couples. Compact footprint. Easy DIY filter change. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Compact footprint",
+        "Easy DIY filter change"
+      ],
+      "specs": {
+        "Technology": "RO",
+        "Capacity": "5 L",
+        "Purification rate": "10 L/hr"
+      },
+      "mrp": 9599,
+      "retailPrice": 7499,
+      "dealerPrice": 5799,
+      "dealerMinQty": 6,
+      "stock": 45,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a small compact white RO water purifier with 5 litre tank and blue tap, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.2,
+      "reviewCount": 623,
+      "warrantyMonths": 12,
+      "tags": [
+        "budget",
+        "compact"
+      ]
+    },
+    {
+      "productId": "WP013",
+      "name": "AquaNova Elite Glass RO 9L",
+      "category": "ro-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "Tempered-glass front, premium RO",
+      "description": "AquaNova Elite Glass RO 9L - tempered-glass front, premium ro. Premium glass finish. UV-LED tank. Smart alerts. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Premium glass finish",
+        "UV-LED tank",
+        "Smart alerts"
+      ],
+      "specs": {
+        "Technology": "RO + UV + UF + Mineral",
+        "Capacity": "9 L",
+        "Panel": "Tempered glass"
+      },
+      "mrp": 25599,
+      "retailPrice": 19999,
+      "dealerPrice": 15599,
+      "dealerMinQty": 3,
+      "stock": 9,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a luxury RO water purifier with black tempered glass front panel and ambient light, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.3,
+      "reviewCount": 676,
+      "warrantyMonths": 12,
+      "tags": [
+        "premium"
+      ]
+    },
+    {
+      "productId": "WP014",
+      "name": "HydroMax Borewell RO 12L",
+      "category": "ro-purifiers",
+      "brand": "HydroMax",
+      "shortDescription": "Built for very hard borewell water",
+      "description": "HydroMax Borewell RO 12L - built for very hard borewell water. Handles TDS up to 3000. Anti-scalant cartridge. Large tank. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Handles TDS up to 3000",
+        "Anti-scalant cartridge",
+        "Large tank"
+      ],
+      "specs": {
+        "Technology": "RO + UV + Anti-scalant",
+        "Capacity": "12 L",
+        "Max input TDS": "3000 ppm"
+      },
+      "mrp": 20499,
+      "retailPrice": 15999,
+      "dealerPrice": 12499,
+      "dealerMinQty": 4,
+      "stock": 16,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a rugged white and dark blue RO water purifier with 12 litre tank, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.4,
+      "reviewCount": 729,
+      "warrantyMonths": 12,
+      "tags": [
+        "ro",
+        "borewell"
+      ]
+    },
+    {
+      "productId": "WP015",
+      "name": "AquaNova UV+UF 7L",
+      "category": "uv-uf-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "Chemical-free purifier for municipal water",
+      "description": "AquaNova UV+UF 7L - chemical-free purifier for municipal water. No water wastage. Kills 99.99% germs. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "No water wastage",
+        "Kills 99.99% germs"
+      ],
+      "specs": {
+        "Technology": "UV + UF",
+        "Capacity": "7 L",
+        "Recommended TDS": "Below 300 ppm"
+      },
+      "mrp": 10199,
+      "retailPrice": 7999,
+      "dealerPrice": 6199,
+      "dealerMinQty": 6,
+      "stock": 30,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white UV water purifier with blue lid and transparent 7 litre tank, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.5,
+      "reviewCount": 782,
+      "warrantyMonths": 12,
+      "tags": [
+        "uv"
+      ]
+    },
+    {
+      "productId": "WP016",
+      "name": "PureFlow Gravity UF 20L",
+      "category": "uv-uf-purifiers",
+      "brand": "PureFlow",
+      "shortDescription": "No electricity needed",
+      "description": "PureFlow Gravity UF 20L - no electricity needed. Works without power. Removes bacteria & cysts. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Works without power",
+        "Removes bacteria & cysts"
+      ],
+      "specs": {
+        "Technology": "UF (gravity)",
+        "Capacity": "20 L",
+        "Electricity": "Not required"
+      },
+      "mrp": 3199,
+      "retailPrice": 2499,
+      "dealerPrice": 1899,
+      "dealerMinQty": 10,
+      "stock": 70,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a gravity based water purifier with two stacked transparent 20 litre containers and a tap, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.6,
+      "reviewCount": 835,
+      "warrantyMonths": 12,
+      "tags": [
+        "budget",
+        "gravity"
+      ]
+    },
+    {
+      "productId": "WP017",
+      "name": "AquaNova UV Inline Purifier",
+      "category": "uv-uf-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "Inline UV for direct-flow taps",
+      "description": "AquaNova UV Inline Purifier - inline uv for direct-flow taps. Direct flow. Lamp life indicator. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Direct flow",
+        "Lamp life indicator"
+      ],
+      "specs": {
+        "Technology": "UV",
+        "Flow": "1 GPM",
+        "Chamber": "SS 304"
+      },
+      "mrp": 6999,
+      "retailPrice": 5499,
+      "dealerPrice": 4299,
+      "dealerMinQty": 6,
+      "stock": 35,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of an inline UV water sterilizer with stainless steel chamber and small power adapter, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.7,
+      "reviewCount": 888,
+      "warrantyMonths": 12,
+      "tags": [
+        "uv"
+      ]
+    },
+    {
+      "productId": "WP018",
+      "name": "PureFlow UV Table-Top",
+      "category": "uv-uf-purifiers",
+      "brand": "PureFlow",
+      "shortDescription": "Counter-top UV purifier",
+      "description": "PureFlow UV Table-Top - counter-top uv purifier. Counter-top design. Activated carbon taste filter. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Counter-top design",
+        "Activated carbon taste filter"
+      ],
+      "specs": {
+        "Technology": "UV + Carbon",
+        "Capacity": "6 L"
+      },
+      "mrp": 8299,
+      "retailPrice": 6499,
+      "dealerPrice": 5099,
+      "dealerMinQty": 6,
+      "stock": 28,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a compact white table-top UV water purifier with blue accents and tap, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.8,
+      "reviewCount": 41,
+      "warrantyMonths": 12,
+      "tags": [
+        "uv"
+      ]
+    },
+    {
+      "productId": "WP019",
+      "name": "HydroMax Whole-House UF",
+      "category": "uv-uf-purifiers",
+      "brand": "HydroMax",
+      "shortDescription": "Filters water for the entire home",
+      "description": "HydroMax Whole-House UF - filters water for the entire home. Protects geysers & taps. Backwash cleaning. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Protects geysers & taps",
+        "Backwash cleaning"
+      ],
+      "specs": {
+        "Technology": "UF hollow fibre",
+        "Flow": "1500 L/hr",
+        "Inlet": "1 inch"
+      },
+      "mrp": 16599,
+      "retailPrice": 12999,
+      "dealerPrice": 10099,
+      "dealerMinQty": 3,
+      "stock": 10,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a whole house water filter system with a tall blue filter vessel and valves, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4,
+      "reviewCount": 94,
+      "warrantyMonths": 12,
+      "tags": [
+        "whole-house"
+      ]
+    },
+    {
+      "productId": "WP020",
+      "name": "AquaNova UV-LED Bottle",
+      "category": "uv-uf-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "Self-cleaning UV-LED smart bottle",
+      "description": "AquaNova UV-LED Bottle - self-cleaning uv-led smart bottle. Purifies in 60 seconds. USB-C charging. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Purifies in 60 seconds",
+        "USB-C charging"
+      ],
+      "specs": {
+        "Technology": "UV-C LED",
+        "Capacity": "500 ml",
+        "Body": "Double-wall steel"
+      },
+      "mrp": 2599,
+      "retailPrice": 1999,
+      "dealerPrice": 1599,
+      "dealerMinQty": 12,
+      "stock": 80,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a stainless steel insulated water bottle with a UV-LED cap glowing blue, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.1,
+      "reviewCount": 147,
+      "warrantyMonths": 12,
+      "tags": [
+        "portable"
+      ]
+    },
+    {
+      "productId": "WP021",
+      "name": "PureFlow Gravity Steel 18L",
+      "category": "uv-uf-purifiers",
+      "brand": "PureFlow",
+      "shortDescription": "Stainless steel gravity purifier",
+      "description": "PureFlow Gravity Steel 18L - stainless steel gravity purifier. Rust-proof steel body. Washable ceramic candle. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Rust-proof steel body",
+        "Washable ceramic candle"
+      ],
+      "specs": {
+        "Technology": "Ceramic + Carbon",
+        "Capacity": "18 L",
+        "Body": "Stainless steel"
+      },
+      "mrp": 4499,
+      "retailPrice": 3499,
+      "dealerPrice": 2699,
+      "dealerMinQty": 8,
+      "stock": 40,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a stainless steel gravity water purifier with two stacked chambers and chrome tap, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.2,
+      "reviewCount": 200,
+      "warrantyMonths": 12,
+      "tags": [
+        "gravity"
+      ]
+    },
+    {
+      "productId": "WP022",
+      "name": "AquaNova Faucet Filter",
+      "category": "uv-uf-purifiers",
+      "brand": "AquaNova",
+      "shortDescription": "Clip-on tap water filter",
+      "description": "AquaNova Faucet Filter - clip-on tap water filter. Fits most taps. 2 spray modes. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Fits most taps",
+        "2 spray modes"
+      ],
+      "specs": {
+        "Technology": "Carbon block",
+        "Life": "900 L"
+      },
+      "mrp": 1899,
+      "retailPrice": 1499,
+      "dealerPrice": 1199,
+      "dealerMinQty": 12,
+      "stock": 90,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white faucet-mounted water filter attached to a chrome kitchen tap, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.3,
+      "reviewCount": 253,
+      "warrantyMonths": 12,
+      "tags": [
+        "budget"
+      ]
+    },
+    {
+      "productId": "WD001",
+      "name": "AquaNova Hot & Cold Floor Dispenser",
+      "category": "water-dispensers",
+      "brand": "AquaNova",
+      "shortDescription": "Floor-standing hot, cold & normal",
+      "description": "AquaNova Hot & Cold Floor Dispenser - floor-standing hot, cold & normal. Child safety lock. Storage cabinet. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Child safety lock",
+        "Storage cabinet"
+      ],
+      "specs": {
+        "Taps": "Hot / Cold / Normal",
+        "Cooling": "Compressor",
+        "Bottle size": "20 L"
+      },
+      "mrp": 15399,
+      "retailPrice": 11999,
+      "dealerPrice": 9399,
+      "dealerMinQty": 4,
+      "stock": 20,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a floor standing white water dispenser with blue and red taps and a 20 litre water bottle on top, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.4,
+      "reviewCount": 306,
+      "warrantyMonths": 12,
+      "tags": [
+        "dispenser"
+      ]
+    },
+    {
+      "productId": "WD002",
+      "name": "AquaNova Table-Top Dispenser",
+      "category": "water-dispensers",
+      "brand": "AquaNova",
+      "shortDescription": "Compact hot & cold dispenser",
+      "description": "AquaNova Table-Top Dispenser - compact hot & cold dispenser. Space saving. Removable drip tray. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Space saving",
+        "Removable drip tray"
+      ],
+      "specs": {
+        "Taps": "Hot / Cold",
+        "Cooling": "Electronic"
+      },
+      "mrp": 8299,
+      "retailPrice": 6499,
+      "dealerPrice": 5099,
+      "dealerMinQty": 6,
+      "stock": 30,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a compact table top white water dispenser with two taps, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.5,
+      "reviewCount": 359,
+      "warrantyMonths": 12,
+      "tags": [
+        "dispenser",
+        "compact"
+      ]
+    },
+    {
+      "productId": "WD003",
+      "name": "PureFlow Bottom-Load Dispenser",
+      "category": "water-dispensers",
+      "brand": "PureFlow",
+      "shortDescription": "No lifting heavy bottles",
+      "description": "PureFlow Bottom-Load Dispenser - no lifting heavy bottles. Bottom loading. Empty bottle alert. Night light. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Bottom loading",
+        "Empty bottle alert",
+        "Night light"
+      ],
+      "specs": {
+        "Taps": "Hot / Cold / Normal",
+        "Loading": "Bottom load",
+        "Cooling": "Compressor"
+      },
+      "mrp": 20499,
+      "retailPrice": 15999,
+      "dealerPrice": 12499,
+      "dealerMinQty": 3,
+      "stock": 12,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a modern black stainless steel bottom loading water dispenser with three taps, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.6,
+      "reviewCount": 412,
+      "warrantyMonths": 12,
+      "tags": [
+        "premium",
+        "dispenser"
+      ]
+    },
+    {
+      "productId": "WD004",
+      "name": "HydroMax Office Dispenser with RO",
+      "category": "water-dispensers",
+      "brand": "HydroMax",
+      "shortDescription": "Bottle-free dispenser with built-in RO",
+      "description": "HydroMax Office Dispenser with RO - bottle-free dispenser with built-in ro. No bottles needed. Hot, cold & ambient. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "No bottles needed",
+        "Hot, cold & ambient"
+      ],
+      "specs": {
+        "Technology": "RO + UV",
+        "Taps": "3",
+        "Capacity": "15 L"
+      },
+      "mrp": 34599,
+      "retailPrice": 26999,
+      "dealerPrice": 21099,
+      "dealerMinQty": 2,
+      "stock": 7,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a tall stainless steel office water dispenser with built-in purifier and three taps, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.7,
+      "reviewCount": 465,
+      "warrantyMonths": 12,
+      "tags": [
+        "commercial",
+        "dispenser"
+      ]
+    },
+    {
+      "productId": "WD005",
+      "name": "AquaNova Water Cooler 80L",
+      "category": "water-dispensers",
+      "brand": "AquaNova",
+      "shortDescription": "Stainless steel water cooler for offices",
+      "description": "AquaNova Water Cooler 80L - stainless steel water cooler for offices. Fast cooling. Food-grade tank. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Fast cooling",
+        "Food-grade tank"
+      ],
+      "specs": {
+        "Capacity": "80 L",
+        "Cooling": "40 L/hr",
+        "Body": "SS 304"
+      },
+      "mrp": 42199,
+      "retailPrice": 32999,
+      "dealerPrice": 25699,
+      "dealerMinQty": 2,
+      "stock": 5,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a large stainless steel commercial water cooler with two push taps, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.8,
+      "reviewCount": 518,
+      "warrantyMonths": 12,
+      "tags": [
+        "commercial"
+      ]
+    },
+    {
+      "productId": "WD006",
+      "name": "PureFlow Mini Dispenser",
+      "category": "water-dispensers",
+      "brand": "PureFlow",
+      "shortDescription": "Normal-water dispenser for bottles",
+      "description": "PureFlow Mini Dispenser - normal-water dispenser for bottles. Fits 20 L jars. Easy to clean. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Fits 20 L jars",
+        "Easy to clean"
+      ],
+      "specs": {
+        "Taps": "Normal",
+        "Material": "ABS"
+      },
+      "mrp": 3799,
+      "retailPrice": 2999,
+      "dealerPrice": 2299,
+      "dealerMinQty": 8,
+      "stock": 50,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a small white plastic water dispenser stand with a single tap, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4,
+      "reviewCount": 571,
+      "warrantyMonths": 12,
+      "tags": [
+        "budget"
+      ]
+    },
+    {
+      "productId": "WD007",
+      "name": "AquaNova Electric Jar Pump",
+      "category": "water-dispensers",
+      "brand": "AquaNova",
+      "shortDescription": "Rechargeable pump for 20L jars",
+      "description": "AquaNova Electric Jar Pump - rechargeable pump for 20l jars. One-touch dispensing. 40 jars per charge. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "One-touch dispensing",
+        "40 jars per charge"
+      ],
+      "specs": {
+        "Battery": "1200 mAh",
+        "Charging": "USB"
+      },
+      "mrp": 999,
+      "retailPrice": 799,
+      "dealerPrice": 599,
+      "dealerMinQty": 20,
+      "stock": 120,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white rechargeable electric water pump dispenser on top of a large water jar, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.1,
+      "reviewCount": 624,
+      "warrantyMonths": 12,
+      "tags": [
+        "budget",
+        "accessory"
+      ]
+    },
+    {
+      "productId": "WD008",
+      "name": "AquaNova Smart Touch Dispenser",
+      "category": "water-dispensers",
+      "brand": "AquaNova",
+      "shortDescription": "Touch-screen instant hot dispenser",
+      "description": "AquaNova Smart Touch Dispenser - touch-screen instant hot dispenser. Tea, coffee & baby-milk presets. Energy efficient. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Tea, coffee & baby-milk presets",
+        "Energy efficient"
+      ],
+      "specs": {
+        "Temperatures": "6 presets",
+        "Heating": "Instant 3 s"
+      },
+      "mrp": 24299,
+      "retailPrice": 18999,
+      "dealerPrice": 14799,
+      "dealerMinQty": 3,
+      "stock": 9,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a sleek white smart water dispenser with touch screen and temperature presets, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.2,
+      "reviewCount": 677,
+      "warrantyMonths": 12,
+      "tags": [
+        "smart",
+        "dispenser"
+      ]
+    },
+    {
+      "productId": "PM001",
+      "name": "AquaNova RO Booster Pump 100 GPD",
+      "category": "pumps",
+      "brand": "AquaNova",
+      "shortDescription": "Diaphragm booster pump for RO",
+      "description": "AquaNova RO Booster Pump 100 GPD - diaphragm booster pump for ro. Silent operation. Long life motor. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Silent operation",
+        "Long life motor"
+      ],
+      "specs": {
+        "Capacity": "100 GPD",
+        "Voltage": "24 V DC",
+        "Pressure": "80 psi"
+      },
+      "mrp": 2399,
+      "retailPrice": 1899,
+      "dealerPrice": 1499,
+      "dealerMinQty": 10,
+      "stock": 80,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a black diaphragm RO booster pump with white housing and blue fittings, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.3,
+      "reviewCount": 730,
+      "warrantyMonths": 12,
+      "tags": [
+        "ro-pump"
+      ]
+    },
+    {
+      "productId": "PM002",
+      "name": "AquaNova RO Booster Pump 75 GPD",
+      "category": "pumps",
+      "brand": "AquaNova",
+      "shortDescription": "Standard RO pump",
+      "description": "AquaNova RO Booster Pump 75 GPD - standard ro pump. Fits most domestic RO. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Fits most domestic RO"
+      ],
+      "specs": {
+        "Capacity": "75 GPD",
+        "Voltage": "24 V DC"
+      },
+      "mrp": 1999,
+      "retailPrice": 1599,
+      "dealerPrice": 1199,
+      "dealerMinQty": 10,
+      "stock": 90,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a compact RO booster pump with grey body, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.4,
+      "reviewCount": 783,
+      "warrantyMonths": 12,
+      "tags": [
+        "ro-pump"
+      ]
+    },
+    {
+      "productId": "PM003",
+      "name": "HydroMax Pressure Booster Pump 0.5HP",
+      "category": "pumps",
+      "brand": "HydroMax",
+      "shortDescription": "Household water pressure booster",
+      "description": "HydroMax Pressure Booster Pump 0.5HP - household water pressure booster. Auto on/off. Copper winding. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Auto on/off",
+        "Copper winding"
+      ],
+      "specs": {
+        "Power": "0.5 HP",
+        "Max head": "30 m",
+        "Type": "Automatic"
+      },
+      "mrp": 9599,
+      "retailPrice": 7499,
+      "dealerPrice": 5799,
+      "dealerMinQty": 4,
+      "stock": 20,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a blue automatic water pressure booster pump with pressure tank, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.5,
+      "reviewCount": 836,
+      "warrantyMonths": 12,
+      "tags": [
+        "booster"
+      ]
+    },
+    {
+      "productId": "PM004",
+      "name": "HydroMax Self-Priming Pump 1HP",
+      "category": "pumps",
+      "brand": "HydroMax",
+      "shortDescription": "Self-priming monoblock pump",
+      "description": "HydroMax Self-Priming Pump 1HP - self-priming monoblock pump. Thermal overload protection. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Thermal overload protection"
+      ],
+      "specs": {
+        "Power": "1 HP",
+        "Max head": "35 m"
+      },
+      "mrp": 7699,
+      "retailPrice": 5999,
+      "dealerPrice": 4699,
+      "dealerMinQty": 4,
+      "stock": 25,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a blue self priming monoblock water pump with metal body, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.6,
+      "reviewCount": 889,
+      "warrantyMonths": 12,
+      "tags": [
+        "monoblock"
+      ]
+    },
+    {
+      "productId": "PM005",
+      "name": "AquaNova Commercial RO Pump 400 GPD",
+      "category": "pumps",
+      "brand": "AquaNova",
+      "shortDescription": "High-output RO pump",
+      "description": "AquaNova Commercial RO Pump 400 GPD - high-output ro pump. For 25-50 LPH plants. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "For 25-50 LPH plants"
+      ],
+      "specs": {
+        "Capacity": "400 GPD",
+        "Voltage": "24 V DC"
+      },
+      "mrp": 5799,
+      "retailPrice": 4499,
+      "dealerPrice": 3499,
+      "dealerMinQty": 4,
+      "stock": 30,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a large heavy-duty RO booster pump with black motor, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.7,
+      "reviewCount": 42,
+      "warrantyMonths": 12,
+      "tags": [
+        "ro-pump",
+        "commercial"
+      ]
+    },
+    {
+      "productId": "PM006",
+      "name": "HydroMax Submersible Pump 1HP",
+      "category": "pumps",
+      "brand": "HydroMax",
+      "shortDescription": "Borewell submersible pump",
+      "description": "HydroMax Submersible Pump 1HP - borewell submersible pump. Stainless steel body. High efficiency. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Stainless steel body",
+        "High efficiency"
+      ],
+      "specs": {
+        "Power": "1 HP",
+        "Stages": "10",
+        "Outlet": "1.25 inch"
+      },
+      "mrp": 12799,
+      "retailPrice": 9999,
+      "dealerPrice": 7799,
+      "dealerMinQty": 2,
+      "stock": 12,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a long stainless steel submersible borewell water pump, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.8,
+      "reviewCount": 95,
+      "warrantyMonths": 12,
+      "tags": [
+        "submersible"
+      ]
+    },
+    {
+      "productId": "PM007",
+      "name": "AquaNova Pressure Pump 24V Kit",
+      "category": "pumps",
+      "brand": "AquaNova",
+      "shortDescription": "Pump + SMPS + fittings kit",
+      "description": "AquaNova Pressure Pump 24V Kit - pump + smps + fittings kit. Ready-to-install kit. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Ready-to-install kit"
+      ],
+      "specs": {
+        "Includes": "Pump, 24V SMPS, fittings"
+      },
+      "mrp": 3099,
+      "retailPrice": 2399,
+      "dealerPrice": 1899,
+      "dealerMinQty": 6,
+      "stock": 45,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of an RO booster pump kit with power adapter and blue connector pipes laid out neatly, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4,
+      "reviewCount": 148,
+      "warrantyMonths": 12,
+      "tags": [
+        "kit"
+      ]
+    },
+    {
+      "productId": "PM008",
+      "name": "HydroMax Inline Shower Booster",
+      "category": "pumps",
+      "brand": "HydroMax",
+      "shortDescription": "Booster for low shower pressure",
+      "description": "HydroMax Inline Shower Booster - booster for low shower pressure. Flow-sensor auto start. Quiet. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Flow-sensor auto start",
+        "Quiet"
+      ],
+      "specs": {
+        "Power": "120 W",
+        "Flow": "20 L/min"
+      },
+      "mrp": 5099,
+      "retailPrice": 3999,
+      "dealerPrice": 3099,
+      "dealerMinQty": 4,
+      "stock": 22,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a compact silver inline shower water booster pump, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.1,
+      "reviewCount": 201,
+      "warrantyMonths": 12,
+      "tags": [
+        "booster"
+      ]
+    },
+    {
+      "productId": "FL001",
+      "name": "RO Membrane 80 GPD",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "High-rejection RO membrane",
+      "description": "RO Membrane 80 GPD - high-rejection ro membrane. Fits standard housings. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Fits standard housings"
+      ],
+      "specs": {
+        "Capacity": "80 GPD",
+        "Rejection": "96%+"
+      },
+      "mrp": 1699,
+      "retailPrice": 1299,
+      "dealerPrice": 999,
+      "dealerMinQty": 20,
+      "stock": 150,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white cylindrical RO membrane filter cartridge with blue end caps, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.2,
+      "reviewCount": 254,
+      "warrantyMonths": 6,
+      "tags": [
+        "membrane"
+      ]
+    },
+    {
+      "productId": "FL002",
+      "name": "RO Membrane 100 GPD",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "High-flow RO membrane",
+      "description": "RO Membrane 100 GPD - high-flow ro membrane. Higher output. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Higher output"
+      ],
+      "specs": {
+        "Capacity": "100 GPD",
+        "Rejection": "97%"
+      },
+      "mrp": 1999,
+      "retailPrice": 1599,
+      "dealerPrice": 1199,
+      "dealerMinQty": 20,
+      "stock": 120,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white RO membrane cartridge in clear packaging, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.3,
+      "reviewCount": 307,
+      "warrantyMonths": 6,
+      "tags": [
+        "membrane"
+      ]
+    },
+    {
+      "productId": "FL003",
+      "name": "Sediment Filter Cartridge 10\"",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Spun 5 micron pre-filter",
+      "description": "Sediment Filter Cartridge 10\" - spun 5 micron pre-filter. Removes mud & rust. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Removes mud & rust"
+      ],
+      "specs": {
+        "Size": "10 inch",
+        "Rating": "5 micron"
+      },
+      "mrp": 299,
+      "retailPrice": 249,
+      "dealerPrice": 199,
+      "dealerMinQty": 50,
+      "stock": 300,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white spun polypropylene sediment water filter cartridge 10 inch, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.4,
+      "reviewCount": 360,
+      "warrantyMonths": 6,
+      "tags": [
+        "pre-filter"
+      ]
+    },
+    {
+      "productId": "FL004",
+      "name": "Carbon Block Filter 10\"",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Removes chlorine & odour",
+      "description": "Carbon Block Filter 10\" - removes chlorine & odour. Better taste & smell. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Better taste & smell"
+      ],
+      "specs": {
+        "Size": "10 inch",
+        "Media": "Activated carbon"
+      },
+      "mrp": 499,
+      "retailPrice": 399,
+      "dealerPrice": 299,
+      "dealerMinQty": 40,
+      "stock": 250,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a black carbon block water filter cartridge with white end caps, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.5,
+      "reviewCount": 413,
+      "warrantyMonths": 6,
+      "tags": [
+        "carbon"
+      ]
+    },
+    {
+      "productId": "FL005",
+      "name": "Inline Post-Carbon Filter",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Taste polishing post filter",
+      "description": "Inline Post-Carbon Filter - taste polishing post filter. Final taste polishing. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Final taste polishing"
+      ],
+      "specs": {
+        "Type": "Inline T33"
+      },
+      "mrp": 399,
+      "retailPrice": 299,
+      "dealerPrice": 199,
+      "dealerMinQty": 40,
+      "stock": 260,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white inline post carbon water filter with push fit connectors, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.6,
+      "reviewCount": 466,
+      "warrantyMonths": 6,
+      "tags": [
+        "carbon"
+      ]
+    },
+    {
+      "productId": "FL006",
+      "name": "Mineral Cartridge",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Adds essential minerals",
+      "description": "Mineral Cartridge - adds essential minerals. Balances taste after RO. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Balances taste after RO"
+      ],
+      "specs": {
+        "Adds": "Ca, Mg, K"
+      },
+      "mrp": 599,
+      "retailPrice": 449,
+      "dealerPrice": 399,
+      "dealerMinQty": 30,
+      "stock": 180,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white inline mineral water filter cartridge with green label band, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.7,
+      "reviewCount": 519,
+      "warrantyMonths": 6,
+      "tags": [
+        "mineral"
+      ]
+    },
+    {
+      "productId": "FL007",
+      "name": "Alkaline Cartridge",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Raises pH to 8+",
+      "description": "Alkaline Cartridge - raises ph to 8+. Alkaline water. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Alkaline water"
+      ],
+      "specs": {
+        "pH boost": "7.5 - 8.5"
+      },
+      "mrp": 699,
+      "retailPrice": 549,
+      "dealerPrice": 399,
+      "dealerMinQty": 30,
+      "stock": 160,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a transparent inline alkaline water filter cartridge showing white mineral balls, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.8,
+      "reviewCount": 572,
+      "warrantyMonths": 6,
+      "tags": [
+        "alkaline"
+      ]
+    },
+    {
+      "productId": "FL008",
+      "name": "Copper Cartridge",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Copper-infused filter",
+      "description": "Copper Cartridge - copper-infused filter. Ayurvedic copper benefits. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Ayurvedic copper benefits"
+      ],
+      "specs": {
+        "Infusion": "Copper"
+      },
+      "mrp": 799,
+      "retailPrice": 599,
+      "dealerPrice": 499,
+      "dealerMinQty": 30,
+      "stock": 140,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of an inline water filter cartridge with copper coloured band, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4,
+      "reviewCount": 625,
+      "warrantyMonths": 6,
+      "tags": [
+        "copper"
+      ]
+    },
+    {
+      "productId": "FL009",
+      "name": "UF Membrane Cartridge",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Hollow-fibre UF cartridge",
+      "description": "UF Membrane Cartridge - hollow-fibre uf cartridge. Removes bacteria & cysts. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Removes bacteria & cysts"
+      ],
+      "specs": {
+        "Pore": "0.01 micron"
+      },
+      "mrp": 899,
+      "retailPrice": 699,
+      "dealerPrice": 499,
+      "dealerMinQty": 25,
+      "stock": 130,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white UF hollow fibre membrane water cartridge, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.1,
+      "reviewCount": 678,
+      "warrantyMonths": 6,
+      "tags": [
+        "uf"
+      ]
+    },
+    {
+      "productId": "FL010",
+      "name": "Complete RO Service Kit",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Yearly service kit - 5 filters",
+      "description": "Complete RO Service Kit - yearly service kit - 5 filters. Everything for annual service. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Everything for annual service"
+      ],
+      "specs": {
+        "Includes": "Membrane, sediment, carbon, post-carbon, mineral"
+      },
+      "mrp": 2599,
+      "retailPrice": 1999,
+      "dealerPrice": 1599,
+      "dealerMinQty": 15,
+      "stock": 90,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a complete RO water purifier service kit with membrane and four filter cartridges arranged on white surface, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.2,
+      "reviewCount": 731,
+      "warrantyMonths": 6,
+      "tags": [
+        "kit",
+        "bestseller"
+      ]
+    },
+    {
+      "productId": "FL011",
+      "name": "Pre-Filter Housing 10\" Set",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Transparent housing with spanner",
+      "description": "Pre-Filter Housing 10\" Set - transparent housing with spanner. See dirt build-up. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "See dirt build-up"
+      ],
+      "specs": {
+        "Size": "10 inch",
+        "Includes": "Housing, spanner, bracket"
+      },
+      "mrp": 1199,
+      "retailPrice": 899,
+      "dealerPrice": 699,
+      "dealerMinQty": 15,
+      "stock": 110,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a transparent 10 inch water filter housing with blue cap and a spanner, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.3,
+      "reviewCount": 784,
+      "warrantyMonths": 6,
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "productId": "FL012",
+      "name": "Gravity Purifier Candle",
+      "category": "filters",
+      "brand": "AquaNova",
+      "shortDescription": "Replacement ceramic candle",
+      "description": "Gravity Purifier Candle - replacement ceramic candle. Washable & reusable. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Washable & reusable"
+      ],
+      "specs": {
+        "Type": "Ceramic + carbon"
+      },
+      "mrp": 399,
+      "retailPrice": 349,
+      "dealerPrice": 299,
+      "dealerMinQty": 30,
+      "stock": 200,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white ceramic water filter candle for gravity purifier, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.4,
+      "reviewCount": 837,
+      "warrantyMonths": 6,
+      "tags": [
+        "gravity"
+      ]
+    },
+    {
+      "productId": "SP001",
+      "name": "SMPS Adapter 24V 2.5A",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Power supply for RO pumps",
+      "description": "SMPS Adapter 24V 2.5A - power supply for ro pumps. Short-circuit protection. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Short-circuit protection"
+      ],
+      "specs": {
+        "Output": "24 V / 2.5 A"
+      },
+      "mrp": 799,
+      "retailPrice": 649,
+      "dealerPrice": 499,
+      "dealerMinQty": 30,
+      "stock": 200,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a black SMPS power adapter 24V with cable, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.5,
+      "reviewCount": 890,
+      "warrantyMonths": 6,
+      "tags": [
+        "electrical"
+      ]
+    },
+    {
+      "productId": "SP002",
+      "name": "Solenoid Valve 24V",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Inlet solenoid valve",
+      "description": "Solenoid Valve 24V - inlet solenoid valve. Stops water when tank is full. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Stops water when tank is full"
+      ],
+      "specs": {
+        "Voltage": "24 V DC"
+      },
+      "mrp": 399,
+      "retailPrice": 349,
+      "dealerPrice": 299,
+      "dealerMinQty": 40,
+      "stock": 220,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white RO solenoid valve with blue push fit connectors and wires, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.6,
+      "reviewCount": 43,
+      "warrantyMonths": 6,
+      "tags": [
+        "valve"
+      ]
+    },
+    {
+      "productId": "SP003",
+      "name": "Float Valve Assembly",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Tank float valve",
+      "description": "Float Valve Assembly - tank float valve. Prevents overflow. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Prevents overflow"
+      ],
+      "specs": {
+        "Fit": "Universal"
+      },
+      "mrp": 299,
+      "retailPrice": 199,
+      "dealerPrice": 155,
+      "dealerMinQty": 40,
+      "stock": 240,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white plastic float valve assembly for water purifier tank, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.7,
+      "reviewCount": 96,
+      "warrantyMonths": 6,
+      "tags": [
+        "valve"
+      ]
+    },
+    {
+      "productId": "SP004",
+      "name": "Swan-Neck Purifier Tap",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Replacement tap",
+      "description": "Swan-Neck Purifier Tap - replacement tap. Easy click fit. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Easy click fit"
+      ],
+      "specs": {
+        "Material": "Food-grade ABS"
+      },
+      "mrp": 399,
+      "retailPrice": 299,
+      "dealerPrice": 199,
+      "dealerMinQty": 30,
+      "stock": 180,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white plastic swan neck water purifier tap, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.8,
+      "reviewCount": 149,
+      "warrantyMonths": 6,
+      "tags": [
+        "tap"
+      ]
+    },
+    {
+      "productId": "SP005",
+      "name": "Stainless Steel Faucet",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Chrome RO faucet",
+      "description": "Stainless Steel Faucet - chrome ro faucet. Designer finish. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Designer finish"
+      ],
+      "specs": {
+        "Material": "SS 304"
+      },
+      "mrp": 1199,
+      "retailPrice": 899,
+      "dealerPrice": 699,
+      "dealerMinQty": 15,
+      "stock": 100,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a chrome stainless steel kitchen RO water faucet, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4,
+      "reviewCount": 202,
+      "warrantyMonths": 6,
+      "tags": [
+        "tap"
+      ]
+    },
+    {
+      "productId": "SP006",
+      "name": "UV Lamp 11W",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Replacement UV lamp",
+      "description": "UV Lamp 11W - replacement uv lamp. Germicidal UV-C. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Germicidal UV-C"
+      ],
+      "specs": {
+        "Power": "11 W",
+        "Life": "8000 hrs"
+      },
+      "mrp": 599,
+      "retailPrice": 499,
+      "dealerPrice": 399,
+      "dealerMinQty": 25,
+      "stock": 150,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a slim UV lamp tube 11 watt with connector, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.1,
+      "reviewCount": 255,
+      "warrantyMonths": 6,
+      "tags": [
+        "uv"
+      ]
+    },
+    {
+      "productId": "SP007",
+      "name": "RO Pipe 1/4\" - 10 m",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Food-grade tubing",
+      "description": "RO Pipe 1/4\" - 10 m - food-grade tubing. Food-grade. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Food-grade"
+      ],
+      "specs": {
+        "Size": "1/4 inch",
+        "Length": "10 m"
+      },
+      "mrp": 299,
+      "retailPrice": 249,
+      "dealerPrice": 199,
+      "dealerMinQty": 50,
+      "stock": 300,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a coil of white quarter inch RO water pipe, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.2,
+      "reviewCount": 308,
+      "warrantyMonths": 6,
+      "tags": [
+        "fitting"
+      ]
+    },
+    {
+      "productId": "SP008",
+      "name": "Push-Fit Connector Set (20 pcs)",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Elbows, tees & straights",
+      "description": "Push-Fit Connector Set (20 pcs) - elbows, tees & straights. Tool-free fitting. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Tool-free fitting"
+      ],
+      "specs": {
+        "Pieces": "20"
+      },
+      "mrp": 499,
+      "retailPrice": 399,
+      "dealerPrice": 299,
+      "dealerMinQty": 25,
+      "stock": 160,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a set of blue and white RO push fit pipe connectors laid out neatly, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.3,
+      "reviewCount": 361,
+      "warrantyMonths": 6,
+      "tags": [
+        "fitting"
+      ]
+    },
+    {
+      "productId": "SP009",
+      "name": "Auto Flush Valve",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Automatic membrane flush",
+      "description": "Auto Flush Valve - automatic membrane flush. Extends membrane life. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Extends membrane life"
+      ],
+      "specs": {
+        "Voltage": "24 V"
+      },
+      "mrp": 599,
+      "retailPrice": 449,
+      "dealerPrice": 399,
+      "dealerMinQty": 25,
+      "stock": 140,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a white auto flush valve for RO purifier with electronic module, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.4,
+      "reviewCount": 414,
+      "warrantyMonths": 6,
+      "tags": [
+        "valve"
+      ]
+    },
+    {
+      "productId": "SP010",
+      "name": "TDS Meter Digital",
+      "category": "spares",
+      "brand": "AquaNova",
+      "shortDescription": "Pocket TDS tester",
+      "description": "TDS Meter Digital - pocket tds tester. Check your water instantly. Backed by AquaNova service network with doorstep installation and genuine spares.",
+      "features": [
+        "Check your water instantly"
+      ],
+      "specs": {
+        "Range": "0-9990 ppm",
+        "Accuracy": "±2%"
+      },
+      "mrp": 499,
+      "retailPrice": 399,
+      "dealerPrice": 299,
+      "dealerMinQty": 40,
+      "stock": 260,
+      "imageUrl": null,
+      "imagePrompt": "professional ecommerce product photo of a digital pen style TDS water tester meter with LCD display, centered, isolated on pure white background, soft studio lighting, photorealistic, sharp focus, no text, no watermark",
+      "images": [],
+      "rating": 4.5,
+      "reviewCount": 467,
+      "warrantyMonths": 6,
+      "tags": [
+        "tool",
+        "bestseller"
+      ]
+    }
+  ]
+}

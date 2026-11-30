@@ -1,0 +1,43 @@
+rules_version = '2';
+
+// Security model
+// - All WRITES go through the Spring Boot backend (Firebase Admin SDK bypasses these rules).
+//   Clients can never change prices, stock, roles or order status directly.
+// - Clients only READ what they need for real-time screens:
+//     * admin panel  -> live orders, dealer applications, service bookings   (role claim = ADMIN)
+//     * mobile app   -> the user's own order / notifications (live order tracking)
+// - The `role` custom claim is set by the backend from users/{uid}.role.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isAdmin() { return signedIn() && request.auth.token.role == 'ADMIN'; }
+    function owns(data) { return signedIn() && data.userId == request.auth.uid; }
+
+    match /orders/{id} {
+      allow read: if isAdmin() || owns(resource.data);
+      allow write: if false;
+    }
+    match /dealerApplications/{id} {
+      allow read: if isAdmin() || owns(resource.data);
+      allow write: if false;
+    }
+    match /serviceBookings/{id} {
+      allow read: if isAdmin() || owns(resource.data);
+      allow write: if false;
+    }
+    match /notifications/{id} {
+      allow read: if owns(resource.data);
+      allow write: if false;
+    }
+    match /users/{uid} {
+      allow read: if isAdmin() || (signedIn() && request.auth.uid == uid);
+      allow write: if false;
+    }
+    // products / categories / addresses are served only through the API
+    // (so the dealer price is never exposed to customers)
+    match /{document=**} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+  }
+}

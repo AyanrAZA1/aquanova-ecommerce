@@ -1,0 +1,8 @@
+# Used by EAS Build instead of .gitignore so that google-services.json and .env
+# (public client config) are uploaded to the build server.
+node_modules/
+.expo/
+android/
+ios/
+dist/
+*.log
